@@ -1,3 +1,6 @@
+## 2026-12-19
+* Add Linux Mint 22.3 and 27 support for apt_source role
+
 ## 2026-08-10
 * Bump for os_upgrade to support os_upgrade_reboot_timeout
 
